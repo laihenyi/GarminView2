@@ -1,0 +1,8 @@
+{
+  "name": "VeloSynth: Pro",
+  "description": "Professional cycling simulator using Web Bluetooth for power meter connection and Google Maps API for real-time street view.",
+  "requestFramePermissions": [
+    "bluetooth",
+    "geolocation"
+  ]
+}
